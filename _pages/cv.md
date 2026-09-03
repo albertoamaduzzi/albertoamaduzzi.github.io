@@ -9,9 +9,25 @@ redirect_from:
 
 {% include base_path %}
 
+**Contact:** [alberto.amaduzzi3@unibo.it](mailto:alberto.amaduzzi3@unibo.it)
+
+<iframe src="{{ '/files/CV_Alberto_Amaduzzi_29_08_2026.pdf' | relative_url }}" title="CV Alberto Amaduzzi" style="width:100%; height:85vh; border:none;">
+  Il tuo browser non supporta la visualizzazione del PDF incorporato.
+  <a href="{{ '/files/CV_Alberto_Amaduzzi_29_08_2026.pdf' | relative_url }}">Apri il PDF in una nuova scheda</a>.
+</iframe>
+
+{% comment %}
+Versione testuale del CV, mantenuta come sorgente/backup ma non mostrata sulla pagina
+(la pagina ora mostra direttamente il PDF sopra). Per tornare alla versione in markdown,
+togli i due tag di commento che racchiudono questo blocco.
+
 About
 ======
-Physicist working on data-driven models, with interests in statistical mechanics, complex systems and quantum physics. Mainly focused on extracting relevant information from data in the setting of urban mobility; currently working on the characterization of a quantum computer, with a broader interest in understanding what a signal is. Experienced with agent-based models (ABM) and data analysis.
+As a Physicist, I specialize in complex systems, statistical physics, and data-driven modeling, alongside practical
+experience in quantum computing, HPC, and agent-based models. My strong foundation in physics gives me a
+deep intuition for underlying AI algorithms and architectures. I am looking for a curious, international
+environment that values rigorous problem-solving, where I can push the state of the art and collaborate to
+build transformative products.
 
 Education
 ======
@@ -79,3 +95,4 @@ Teaching
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+{% endcomment %}
