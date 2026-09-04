@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-In this website I share the informations I think are useful about my working life.
-This page is conceived as index for different sections.
+I am Alberto Amaduzzi, currently research intern at INRIM completing a master in High Performance and Quantum Computing with the University of Bologna where I will benchmark Lagrange 5 qubit quantum computer https://orizzonti.polito.it/it/2025/quantum-computing-strumenti-di-calcolo-che-vengono-dal-futuro/ . 
+This work comes after having concluded a phD in physics with the University of Bologna in the City Science group https://physycom.github.io/research/ and in collaboration with Fondazione Bruno Kessler Chub Lab group https://chub.fbk.eu/ and University of Berkeley in HumNetLab https://humnetlab.berkeley.edu/ .
+During my phD I have studied Urban Systems through analyisis inspired by Statistical Physics.
+
+To contact me write to aamaduzzi0(at)gmail(dot)com
 # 
-The list of publications can be found in [Publications]({{ '/publications/' | relative_url }})
-# Projects
-The ongoing projects are contained in [Projects]({{ '/projects' | relative_url }}). Here I upload documents about my ongoing work.
-# Posts
-In [Projects]({{ '/posts' | relative_url }}) you can find short articles about what I care. 
-======
-Finally, you can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+The list of publications can be found in https://scholar.google.com/citations?user=_WSUTn4AAAAJ&hl=it&oi=ao
+You can find the list of talks and some presentations in [Talks]({{ '/talks/' | relative_url }}) 
+My current cv in [cv]({{ '/cv/' | relative_url }})
+

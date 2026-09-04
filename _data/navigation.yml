@@ -11,11 +11,13 @@ main:
   - title: "Talks"
     url: /talks/    
 
-  - title: "Teaching"
-    url: /teaching/    
+  # Temporarily hidden while being updated - restore by uncommenting
+  # - title: "Teaching"
+  #   url: /teaching/
 
-  - title: "Blog Posts"
-    url: /year-archive/
+  # Temporarily hidden while being updated - restore by uncommenting
+  # - title: "Blog Posts"
+  #   url: /year-archive/
     
   - title: "CV"
     url: /cv/

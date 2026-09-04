@@ -12,3 +12,6 @@ Gemfile.lock
 node_modules
 package-lock.json
 _to_delete/
+
+# Windows Explorer folder metadata
+desktop.ini

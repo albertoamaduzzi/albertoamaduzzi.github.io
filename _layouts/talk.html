@@ -42,6 +42,23 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {{ content }}
+
+        {% if page.paperurl %}
+          {% if page.paperurl contains ".pdf" %}
+            <iframe src="{{ page.paperurl | relative_url }}" title="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}" style="width:100%; height:85vh; border:none; margin-top:1em;">
+              Il tuo browser non supporta la visualizzazione del file incorporato.
+              <a href="{{ page.paperurl | relative_url }}">Apri il file in una nuova scheda</a>.
+            </iframe>
+          {% elsif page.paperurl contains ".ppt" %}
+            <iframe src="https://view.officeapps.live.com/op/embed.aspx?src={{ page.paperurl | absolute_url | url_encode }}" title="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}" style="width:100%; height:85vh; border:none; margin-top:1em;" frameborder="0">
+              Il tuo browser non supporta la visualizzazione del file incorporato.
+              <a href="{{ page.paperurl | relative_url }}">Apri il file in una nuova scheda</a>.
+            </iframe>
+          {% else %}
+            <p><a href="{{ page.paperurl | relative_url }}" class="btn">Scarica il file</a></p>
+          {% endif %}
+        {% endif %}
+
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
