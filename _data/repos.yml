@@ -1,0 +1,36 @@
+# Repositories that have tutorials on the site.
+# Each key is the "repo" value used in the front matter of files in _tutorials/.
+# Order here = order of the buttons on the /tutorials/ page.
+# A repo with no tutorials yet is listed with a "coming soon" note.
+# private: true  -> no link to GitHub is shown (visitors could not open it).
+
+dwave_for_mobility:
+  title: "Rescheduling trains with a quantum annealer"
+  github: https://github.com/albertoamaduzzi/dwave_for_mobility/tree/alternative_branch_alberto
+  private: true
+  topic: Quantum optimization
+  summary: "After a delay, decide when each train enters each station so that the weighted delay is small: from synthetic railway networks to a QUBO solved on a D-Wave QPU."
+
+excursions:
+  title: "Excursions on the circle"
+  github: https://github.com/albertoamaduzzi/excursions
+  topic: Stochastic processes
+  summary: "Stochastic processes on S¹ and how to analyse periodic trajectories."
+
+human_mobility_covid:
+  title: "Human mobility under COVID-19"
+  github: https://github.com/albertoamaduzzi/human_mobility_covid
+  topic: Human mobility
+  summary: "Reproducing the metrics and plots of the statistical laws of mobility under restrictions."
+
+markov_process_in_road_network:
+  title: "Markov processes on road networks"
+  github: https://github.com/albertoamaduzzi/markov_process_in_road_network
+  topic: Networks
+  summary: "A Markov description of traffic on road networks in statistical equilibrium."
+
+benchmark_quantum_computer:
+  title: "Benchmarking a quantum computer"
+  github: https://github.com/albertoamaduzzi/benchmark_quantum_computer
+  topic: Quantum computing
+  summary: "Characterising a 5-qubit superconducting device."

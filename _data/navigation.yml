@@ -19,5 +19,8 @@ main:
   # - title: "Blog Posts"
   #   url: /year-archive/
     
+  - title: "Tutorials"
+    url: /tutorials/
+
   - title: "CV"
     url: /cv/

@@ -230,6 +230,9 @@ collections:
   projects:
     output: true
     permalink: /:collection/:path/
+  tutorials:
+    output: true
+    permalink: /:collection/:path/
 
 # These settings control how pages and collections are included in the site
 defaults:
@@ -296,6 +299,15 @@ defaults:
       permalink: /projects/
       collection: projects
       author_profile: true
+  # _tutorials
+  - scope:
+      path: ""
+      type: tutorials
+    values:
+      layout: tutorial
+      author_profile: true
+      share: true
+      read_time: true
 # Sass/SCSS
 sass:
   sass_dir: _sass
