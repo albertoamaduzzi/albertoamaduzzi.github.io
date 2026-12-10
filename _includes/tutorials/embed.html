@@ -1,0 +1,6 @@
+{% comment %}
+Embed an exported HTML figure (Folium map, Plotly, Bokeh, ...) stored in assets/.
+Usage: {% include tutorials/embed.html src="/assets/overtourism/map.html" height="500" %}
+{% endcomment %}
+{% include base_path %}
+<iframe class="tut-embed" src="{{ base_path }}{{ include.src }}" loading="lazy" style="height: {{ include.height | default: 480 }}px" title="{{ include.title | default: 'Interactive figure' }}"></iframe>

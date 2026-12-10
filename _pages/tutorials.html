@@ -1,0 +1,73 @@
+---
+layout: archive
+title: "Tutorials"
+permalink: /tutorials/
+author_profile: true
+---
+
+{% include base_path %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/tutorials.css">
+
+<p>Step-by-step guides to the code in my repositories, with animations and examples you can run in the browser. Pick a repository:</p>
+
+<div class="tut-filters" role="tablist">
+  <button class="tut-filter is-active" data-repo="all" role="tab" aria-selected="true">All</button>
+  {% for r in site.data.repos %}
+    <button class="tut-filter" data-repo="{{ r[0] }}" role="tab" aria-selected="false">{{ r[1].title }}</button>
+  {% endfor %}
+</div>
+
+{% for r in site.data.repos %}
+  {% assign key = r[0] %}
+  {% assign repo = r[1] %}
+  {% assign tuts = site.tutorials | where: "repo", key | sort: "order" %}
+  <section class="tut-repo" data-repo="{{ key }}">
+    <header class="tut-repo__head">
+      <span class="tut-topic">{{ repo.topic }}</span>
+      <h2>{{ repo.title }}</h2>
+      <p>{{ repo.summary }}</p>
+      {% if repo.private %}<span class="tut-badge">code in a private repository</span>{% else %}<a class="btn btn--small" href="{{ repo.github }}"><i class="fab fa-github" aria-hidden="true"></i> {{ key }}</a>{% endif %}
+    </header>
+    {% if tuts.size > 0 %}
+      <ol class="tut-list">
+        {% for t in tuts %}
+          <li>
+            <a href="{{ base_path }}{{ t.url }}">{{ t.title }}</a>
+            {% if t.excerpt %}<span class="tut-list__excerpt">{{ t.excerpt | strip_html | truncate: 140 }}</span>{% endif %}
+            <span class="tut-badges">
+              {% if t.has_animation %}<span class="tut-badge">animation</span>{% endif %}
+              {% if t.has_runnable %}<span class="tut-badge">runnable</span>{% endif %}
+            </span>
+          </li>
+        {% endfor %}
+      </ol>
+    {% else %}
+      <p class="tut-soon">Tutorials coming soon.</p>
+    {% endif %}
+  </section>
+{% endfor %}
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.tut-filter');
+  var sections = document.querySelectorAll('.tut-repo');
+  function show(repo) {
+    buttons.forEach(function (b) {
+      var on = b.dataset.repo === repo;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on);
+    });
+    sections.forEach(function (s) {
+      s.hidden = !(repo === 'all' || s.dataset.repo === repo);
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      show(b.dataset.repo);
+      history.replaceState(null, '', b.dataset.repo === 'all' ? location.pathname : '#' + b.dataset.repo);
+    });
+  });
+  var initial = location.hash.slice(1);
+  if (initial && document.querySelector('.tut-repo[data-repo="' + initial + '"]')) show(initial);
+})();
+</script>

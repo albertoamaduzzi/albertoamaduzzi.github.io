@@ -1,0 +1,30 @@
+---
+layout: single
+---
+{% include base_path %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/tutorials.css">
+{% assign repo = site.data.repos[page.repo] %}
+{% assign series = site.tutorials | where: "repo", page.repo | sort: "order" %}
+
+{% if repo %}
+<div class="tut-banner">
+  <span>Part of the <a href="{{ base_path }}/tutorials/#{{ page.repo }}">{{ repo.title }}</a> tutorials</span>
+  {% if repo.private %}<span class="tut-badge">code in a private repository</span>{% else %}<a class="btn btn--small" href="{{ repo.github }}"><i class="fab fa-github" aria-hidden="true"></i> View the repository</a>{% endif %}
+</div>
+{% endif %}
+
+{{ content }}
+
+{% if series.size > 1 %}
+<nav class="tut-series" aria-label="Tutorial series">
+  {% for t in series %}
+    {% if t.url == page.url %}
+      {% assign i = forloop.index0 %}
+    {% endif %}
+  {% endfor %}
+  {% assign prev_i = i | minus: 1 %}
+  {% assign next_i = i | plus: 1 %}
+  {% if i > 0 %}<a class="btn" href="{{ base_path }}{{ series[prev_i].url }}">&larr; {{ series[prev_i].title }}</a>{% else %}<span></span>{% endif %}
+  {% if next_i < series.size %}<a class="btn" href="{{ base_path }}{{ series[next_i].url }}">{{ series[next_i].title }} &rarr;</a>{% endif %}
+</nav>
+{% endif %}

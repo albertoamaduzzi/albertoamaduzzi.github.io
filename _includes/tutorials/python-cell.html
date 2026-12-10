@@ -1,0 +1,14 @@
+{% comment %}
+Runnable Python cell (Pyodide, runs in the reader's browser).
+Usage in a tutorial:
+  {% capture code %}
+  import numpy as np
+  print(np.arange(5))
+  {% endcapture %}
+  {% include tutorials/python-cell.html code=code packages="numpy,matplotlib" %}
+matplotlib figures are shown automatically after the code runs.
+{% endcomment %}
+{% include base_path %}
+<div class="py-cell" data-packages="{{ include.packages }}"><div class="py-cell__bar"><span>Python · runs in your browser</span><button class="py-cell__run" type="button">&#9654; Run</button></div><textarea class="py-cell__code" spellcheck="false">{{ include.code | strip | escape | replace: "
+", "&#10;" }}</textarea><div class="py-cell__out"></div></div>
+<script src="{{ base_path }}/assets/js/python-cell.js" defer></script>

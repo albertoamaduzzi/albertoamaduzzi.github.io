@@ -1,0 +1,8 @@
+{% comment %}
+Interactive animation. The script at `src` finds its container by `id`
+and draws into it (canvas, controls, ...).
+Usage: {% include tutorials/animation.html id="circle-walk" src="/assets/tutorials/excursions/circle-walk.js" caption="..." %}
+{% endcomment %}
+{% include base_path %}
+<figure class="tut-demo" id="{{ include.id }}"><canvas width="840" height="840" aria-label="{{ include.caption | default: 'Animation' }}"></canvas><div class="tut-demo__controls"></div>{% if include.caption %}<figcaption class="tut-demo__caption">{{ include.caption }}</figcaption>{% endif %}</figure>
+<script src="{{ base_path }}{{ include.src }}" defer></script>
