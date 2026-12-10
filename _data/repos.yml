@@ -2,9 +2,11 @@
 # Each key is the "repo" value used in the front matter of files in _tutorials/.
 # Order here = order of the buttons on the /tutorials/ page.
 # private: true  -> no link to GitHub is shown (visitors could not open it).
+# label: text of the GitHub button (default: the key).
 
 unlearnable_games:
   title: "Unlearnable games and a quantum planner"
   github: https://github.com/albertoamaduzzi/Projects_master_HPQC/tree/main/scripts/QuantumComputing/Dimod
+  label: "Projects_master_HPQC / Dimod"
   topic: Quantum optimization
   summary: "An economy of learning agents that settle for 'good enough', the planner's problem behind it, and how far a D-Wave quantum annealer gets at solving it: embedding, calibration and results."

@@ -26,7 +26,7 @@ author_profile: true
       <span class="tut-topic">{{ repo.topic }}</span>
       <h2>{{ repo.title }}</h2>
       <p>{{ repo.summary }}</p>
-      {% if repo.private %}<span class="tut-badge">code in a private repository</span>{% else %}<a class="btn btn--small" href="{{ repo.github }}"><i class="fab fa-github" aria-hidden="true"></i> {{ key }}</a>{% endif %}
+      {% if repo.private %}<span class="tut-badge">code in a private repository</span>{% else %}<a class="btn btn--small" href="{{ repo.github }}"><i class="fab fa-github" aria-hidden="true"></i> {{ repo.label | default: key }}</a>{% endif %}
     </header>
     {% if tuts.size > 0 %}
       <ol class="tut-list">
