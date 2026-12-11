@@ -122,7 +122,7 @@ Click a **class** to see its potential and its affinity with every other class, 
   var svg = document.getElementById("hc-svg"), info = document.getElementById("hc-info"), list = document.getElementById("hc-tris");
   var NS = "http://www.w3.org/2000/svg";
   function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
-  function colour(v, vmax) {           // diverging blue - white - red
+  function colour(v, vmax) {           /* diverging blue - white - red */
     var t = Math.max(-1, Math.min(1, v / vmax)), r, g, b;
     if (t >= 0) { r = 255; g = Math.round(255 - 150 * t); b = Math.round(255 - 170 * t); }
     else { r = Math.round(255 + 200 * t); g = Math.round(255 + 120 * t); b = 255; }
