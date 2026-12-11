@@ -44,3 +44,12 @@
 .py-cell__out pre { margin: 0; white-space: pre-wrap; background: none; padding: 0; }
 .py-cell__out .err { color: #b00020; }
 .py-cell__out img { max-width: 100%; display: block; margin: .5em auto 0; }
+
+/* "Code behind this figure": input (given) -> computation -> drawing */
+details.fig-code { margin: -0.6em 0 1.6em; border: 1px solid #d8dee6; border-left: 4px solid #2a78d6; border-radius: 4px; background: #f7f9fc; font-size: 0.92em; }
+details.fig-code > summary { cursor: pointer; padding: 0.45em 0.8em; font-weight: 600; color: #2a4a7a; }
+details.fig-code[open] > summary { border-bottom: 1px solid #d8dee6; }
+details.fig-code > *:not(summary) { margin-left: 0.9em; margin-right: 0.9em; }
+details.fig-code .step { display: inline-block; font-size: 0.78em; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; border-radius: 3px; padding: 0.05em 0.5em; margin-right: 0.4em; }
+details.fig-code .step.in { background: #6b7a8f; } details.fig-code .step.fn { background: #2a78d6; } details.fig-code .step.out { background: #3a9a5b; } details.fig-code .step.draw { background: #eb6834; }
+table.mem td, table.mem th { font-size: 0.86em; }

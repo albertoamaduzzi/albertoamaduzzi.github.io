@@ -10,3 +10,10 @@ unlearnable_games:
   label: "Projects_master_HPQC / Dimod"
   topic: Quantum optimization
   summary: "An economy of learning agents that settle for 'good enough', the planner's problem behind it, and how far a D-Wave quantum annealer gets at solving it: embedding, calibration and results."
+
+netmob25:
+  title: "Traffic in Bologna as a Markov process"
+  github: https://github.com/physycom/netmob25
+  private: true
+  topic: Human mobility
+  summary: "Bologna's roads in seven fuzzy speed classes, the transition rates between them, their Markov order and currents, and a Hodge decomposition that turns the drivers' choices into sources, sinks and circulation. Only aggregated statistics are shown."
